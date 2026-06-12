@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Smart Water Meter</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-container">
+
+    <div class="dashboard-header">
+      <h1>Bun venit, <span id="userName"></span></h1>
+      <button class="btn-outline" onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Consumption chart -->
+    <section id="chartSection" class="hidden">
+      <div class="date-filter">
+        <label>De la <input type="date" id="dateStart" onchange="applyDateFilter()"></label>
+        <label>Până la <input type="date" id="dateEnd" onchange="applyDateFilter()"></label>
+      </div>
+      <canvas id="waterChart" width="400" height="200"></canvas>
+    </section>
+
+    <!-- Device management -->
+    <section class="devices-section">
+      <h2>Dispozitivele mele</h2>
+
+      <form class="device-form" onsubmit="addDevice(event)">
+        <input type="text" id="deviceName" placeholder="Nume dispozitiv" required>
+        <input type="text" id="deviceDesc" placeholder="Descriere (opțional)">
+        <button type="submit">Adaugă dispozitiv</button>
+      </form>
+
+      <div id="deviceList"></div>
+    </section>
+
+    <!-- Shared devices -->
+    <section class="devices-section" id="sharedSection" style="display:none">
+      <h2>Partajate cu mine</h2>
+      <div id="sharedDeviceList"></div>
+    </section>
+
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Water Meter</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Water Meter</h1>
+
+    <div id="loginForm" class="form-container">
+      <h2>Autentificare</h2>
+      <input type="text" id="loginEmail" placeholder="Email">
+      <input type="password" id="loginPassword" placeholder="Parola">
+      <button onclick="login()">Conectează-te</button>
+      <p>Nu ai cont? <a href="#" onclick="showSignup()">Înregistrează-te</a></p>
+    </div>
+
+    <div id="signupForm" class="form-container hidden">
+      <h2>Înregistrare</h2>
+      <input type="text" id="signupName" placeholder="Nume complet">
+      <input type="text" id="signupEmail" placeholder="Email">
+      <input type="password" id="signupPassword" placeholder="Parola">
+      <button onclick="signup()">Creează cont</button>
+      <p>Ai cont? <a href="#" onclick="showLogin()">Autentifică-te</a></p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

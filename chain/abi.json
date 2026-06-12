@@ -1,0 +1,30 @@
+[
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": false, "name": "dbId",             "type": "uint256" },
+      { "indexed": true,  "name": "device",            "type": "string"  },
+      { "indexed": false, "name": "pulsesPerSec",      "type": "uint32"  },
+      { "indexed": false, "name": "flowRateMilli",     "type": "uint32"  },
+      { "indexed": false, "name": "totalLitersMilli",  "type": "uint32"  },
+      { "indexed": false, "name": "totalMl",           "type": "uint32"  },
+      { "indexed": false, "name": "timestamp",         "type": "uint256" }
+    ],
+    "name": "ReadingRecorded",
+    "type": "event"
+  },
+  {
+    "inputs": [
+      { "name": "dbId",            "type": "uint256" },
+      { "name": "device",          "type": "string"  },
+      { "name": "pulsesPerSec",    "type": "uint32"  },
+      { "name": "flowRateMilli",   "type": "uint32"  },
+      { "name": "totalLitersMilli","type": "uint32"  },
+      { "name": "totalMl",         "type": "uint32"  }
+    ],
+    "name": "record",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]
